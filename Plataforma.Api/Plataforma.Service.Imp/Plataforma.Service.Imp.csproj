@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plataforma.Entity\Plataforma.Entity.csproj" />
+    <ProjectReference Include="..\Plataforma.Repository\Plataforma.Repository.csproj" />
+    <ProjectReference Include="..\Plataforma.Service\Plataforma.Service.csproj" />
+    <ProjectReference Include="..\Plataforma.Shared\Plataforma.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

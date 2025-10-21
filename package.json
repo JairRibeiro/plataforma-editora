@@ -1,0 +1,39 @@
+{
+  "name": "plataforma-editora",
+  "version": "1.0.0",
+  "description": "Plataforma completa para gestão de escolas, alunos e parcelas",
+  "scripts": {
+    "start": "node scripts/start-platform.js",
+    "setup": "node scripts/setup.js",
+    "install-all": "npm run install:api && npm run install:web",
+    "install:api": "cd Plataforma.Api/Plataforma.API && dotnet restore",
+    "install:web": "cd Plataforma.View && npm install",
+    "build:api": "cd Plataforma.Api/Plataforma.API && dotnet build",
+    "build:web": "cd Plataforma.View && npm run build",
+    "test": "cd Plataforma.Api && dotnet test",
+    "dev:api": "cd Plataforma.Api/Plataforma.API && dotnet run",
+    "dev:web": "cd Plataforma.View && npm run dev"
+  },
+  "keywords": [
+    "editora",
+    "escola",
+    "aluno",
+    "parcela",
+    "asp.net core",
+    "nextjs",
+    "typescript"
+  ],
+  "author": "Plataforma Editora",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "dotnet": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seu-usuario/plataforma-editora.git"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
